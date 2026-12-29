@@ -67,7 +67,7 @@
 
 ## 2.3.0 增补（2026-12-24，四路全网搜 + 自写深度探测）
 
-作者 Tong，开源 GPL-3.0-or-later 不变，上游出处保留。未编译、未真机验证、未推送（推送由另一代理提交到 xiaotong123520/blzs）。
+作者 Tong，开源 GPL-3.0-or-later 不变，上游出处保留。未编译、未真机验证、未推送（推送由另一代理提交到 TongCore/blzs）。
 
 ### 搜过但无实证键（0 个新已验证 App）
 - 国际社交/AI/办公 46 条（search-intl.md）：可加入 0；官方已适配 23（Telegram/WhatsApp/Signal/Reddit/Threads/Spotify/Netflix/ChatGPT/Claude/Gemini/Slack/Teams/Outlook/Gmail/Chrome/1Password/GitHub/Dropbox/Todoist/Booking/PayPal/Revolut/Apple Music），探测 14，未找到 9。Meta 同栈 mc_overrides 组号未找到，不套用 IG/FB 键。

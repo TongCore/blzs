@@ -457,7 +457,7 @@ final class HotUpdateStore: ObservableObject {
     /// refresh 序号：只认最后发起的那次结果，先发起后完成的旧结果丢弃，
     /// 防同版 config 两次拉取内容不同时旧的覆盖新的（新公告被吞/旧的复弹）。
     private var refreshSequence = 0
-    private let url = URL(string: "https://raw.githubusercontent.com/xiaotong123520/blzs/main/config.json")
+    private let url = URL(string: "https://raw.githubusercontent.com/TongCore/blzs/main/config.json")
     private var cacheURL: URL? {
         FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?
             .appendingPathComponent("remote-config.json")

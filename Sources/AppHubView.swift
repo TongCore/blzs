@@ -664,7 +664,7 @@ struct AppHubView: View {
                 }
                 if hot.config?.features?.showHotUpdate ?? true { HotUpdateSection() }
                 Section(GL("开源许可")) {
-                    Link(destination: URL(string: hot.config?.author?.repoURL ?? "") ?? URL(string: "https://github.com/xiaotong123520/blzs") ?? URL(fileURLWithPath: "/")) { Text("玻璃助手 · 作者 \(hot.config?.author?.name ?? "Tong") · 微信 \(hot.config?.author?.wechat ?? "CintaLt")").foregroundStyle(.blue) }
+                    Link(destination: URL(string: hot.config?.author?.repoURL ?? "") ?? URL(string: "https://github.com/TongCore/blzs") ?? URL(fileURLWithPath: "/")) { Text("玻璃助手 · 作者 \(hot.config?.author?.name ?? "Tong") · 微信 \(hot.config?.author?.wechat ?? "CintaLt")").foregroundStyle(.blue) }
                     Link(GL("WCDuoGlass · 上游项目"), destination: URL(string: "https://github.com/PIE-xu/WCDuoGlass")!)
                     Link(GL("WBDuoGlass · 作者 QQ1828848182"), destination: URL(string: "https://github.com/QQ1828848182/WBDuoGlass")!)
                     Link(GL("WQ Files · hotd0g 接入参考"), destination: URL(string: "https://github.com/kolbicz/WQFiles")!)
